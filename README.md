@@ -1,3 +1,5 @@
+> **This is a copy of [ttcli](https://github.com/wimdeblauwe/ttcli) by Wim Deblauwe.** Go there for updates, questions and issues.
+
 # Taming Thymeleaf CLI
 
 > 📕 Want to build a full web application with Spring Boot and Thymeleaf?
